@@ -1,10 +1,10 @@
 <div align="center">
 
 # ⚡ UNISWAP — HỆ THỐNG TRAO ĐỔI ĐỒ SINH VIÊN THÔNG MINH
-[![Status](https://img.shields.io/badge/Status-Ho%E1%BA%A1t%2_%C4%90%E1%BB%99ng-success?style=for-the-badge&logo=appveyor)](https://uniswap.id.vn)
+[![Status](https://img.shields.io/badge/Status-Ho%E1%BA%A1t%20%C4%90%E1%BB%99ng-success?style=for-the-badge&logo=appveyor)](https://uniswap.id.vn)
 [![Domain](https://img.shields.io/badge/Domain-uniswap.id.vn-blue?style=for-the-badge&logo=google-chrome)](https://uniswap.id.vn)
 [![Platform](https://img.shields.io/badge/Platform-Web%20Fullstack-orange?style=for-the-badge&logo=react)](https://github.com/nguyenthivui219788-cloud/UniSwap_He_Thong_Trao_Doi_Do_Sinh_Vien)
-[![License](https://img.shields.io/badge/License-MIT-yellow.badge?style=for-the-badge)](https://github.com/nguyenthivui219788-cloud/UniSwap_He_Thong_Trao_Doi_Do_Sinh_Vien)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://github.com/nguyenthivui219788-cloud/UniSwap_He_Thong_Trao_Doi_Do_Sinh_Vien)
 
 *Nền tảng kết nối trao đổi, mua bán, cho mượn và tặng đồ dùng học tập hàng đầu dành cho sinh viên.*
 
